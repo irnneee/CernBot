@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 8f00dad84974c3b309b5e8cfb3b78b22
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - pantallaCamara1: {fileID: 7163490995911848726, guid: 5870f8e1c4c6929e595a53f1c1c849cc, type: 3}
+  - pantallaCamara2: {fileID: 6643258524647895722, guid: 7d95052b256399a98802c11344f4649c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
